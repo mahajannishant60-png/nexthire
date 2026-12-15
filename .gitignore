@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated data (re-create it by running the pipeline)
+data/
+data_demo/
+ci_data/

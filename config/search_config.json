@@ -1,0 +1,14 @@
+{
+  "country": "in",
+  "search_terms": [
+    "data analyst",
+    "business analyst",
+    "product analyst",
+    "financial analyst",
+    "reporting analyst"
+  ],
+  "results_per_page": 50,
+  "max_pages_per_term": 10,
+  "max_days_old": 30,
+  "pause_seconds": 3
+}

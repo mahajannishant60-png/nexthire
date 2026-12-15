@@ -1,0 +1,65 @@
+{
+  "source": "MADE-UP TEST DATA - shaped like an Adzuna API response, used only by tests and CI. Never analyse this.",
+  "extracted_at": "2026-12-01T09:00:00+00:00",
+  "postings": [
+    {
+      "id": "1001", "title": "Senior Data Analyst",
+      "description": "We need <strong>SQL</strong>, Python and Power BI skills. Excellent communication. Hybrid working.",
+      "company": {"display_name": "Acme Analytics"},
+      "location": {"display_name": "Bengaluru, Karnataka", "area": ["India", "Karnataka", "Bengaluru"]},
+      "category": {"label": "IT Jobs"}, "contract_time": "full_time",
+      "salary_min": 1200000, "salary_max": 1800000, "salary_is_predicted": "0",
+      "created": "2026-11-28T10:00:00Z", "redirect_url": "https://example.com/1001", "_search_term": "data analyst"
+    },
+    {
+      "id": "1001", "title": "Senior Data Analyst",
+      "description": "We need <strong>SQL</strong>, Python and Power BI skills. Excellent communication. Hybrid working.",
+      "company": {"display_name": "Acme Analytics"},
+      "location": {"display_name": "Bengaluru, Karnataka", "area": ["India", "Karnataka", "Bengaluru"]},
+      "category": {"label": "IT Jobs"}, "contract_time": "full_time",
+      "salary_min": 1200000, "salary_max": 1800000, "salary_is_predicted": "0",
+      "created": "2026-11-28T10:00:00Z", "redirect_url": "https://example.com/1001", "_search_term": "business analyst"
+    },
+    {
+      "id": "1002", "title": "Business Analyst",
+      "description": "Requirements gathering with stakeholders, JIRA, Agile and advanced Excel. Remote.",
+      "company": {"display_name": "Globex Consulting"},
+      "location": {"display_name": "Gurugram, Haryana", "area": ["India", "Haryana", "Gurugram"]},
+      "category": {"label": "Consultancy Jobs"}, "contract_time": "full_time",
+      "salary_min": 800000, "salary_max": 1000000, "salary_is_predicted": "1",
+      "created": "2026-11-20T10:00:00Z", "redirect_url": "https://example.com/1002", "_search_term": "business analyst"
+    },
+    {
+      "id": "1003", "title": "Junior Data Analyst (MIS)",
+      "description": "Daily MIS reports in Excel and VBA. Knowledge of R is a plus.",
+      "company": {"display_name": "Initech"},
+      "location": {"display_name": "Mumbai, Maharashtra", "area": ["India", "Maharashtra", "Mumbai"]},
+      "category": {"label": "IT Jobs"},
+      "created": "2026-11-25T10:00:00Z", "redirect_url": "https://example.com/1003", "_search_term": "data analyst"
+    },
+    {
+      "id": "1004", "title": "Junior Data Analyst (MIS)",
+      "description": "Daily MIS reports in Excel and VBA. Knowledge of R is a plus.",
+      "company": {"display_name": "Initech"},
+      "location": {"display_name": "Mumbai, Maharashtra", "area": ["India", "Maharashtra", "Mumbai"]},
+      "category": {"label": "IT Jobs"},
+      "created": "2026-11-27T10:00:00Z", "redirect_url": "https://example.com/1004", "_search_term": "data analyst"
+    },
+    {
+      "id": "1005", "title": "Product Analyst",
+      "description": "A/B testing, statistics and SQL on BigQuery. Commission-free role.",
+      "company": {"display_name": "Umbrella Apps"},
+      "location": {"display_name": "Karnataka", "area": ["India", "Karnataka"]},
+      "category": {"label": "IT Jobs"}, "contract_time": "full_time",
+      "salary_min": 50, "salary_max": 60, "salary_is_predicted": "0",
+      "created": "2026-11-30T10:00:00Z", "redirect_url": "https://example.com/1005", "_search_term": "product analyst"
+    },
+    {
+      "title": "Analyst with no id",
+      "description": "Should be dropped.",
+      "company": {"display_name": "Nobody"},
+      "location": {"display_name": "Delhi", "area": ["India", "Delhi", "New Delhi"]},
+      "created": "2026-11-30T10:00:00Z"
+    }
+  ]
+}

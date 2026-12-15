@@ -1,0 +1,10 @@
+# Never copy secrets, local data or virtual environments into the image
+.env
+.venv/
+data/
+data_demo/
+powerbi/
+docs/
+.git/
+__pycache__/
+.pytest_cache/

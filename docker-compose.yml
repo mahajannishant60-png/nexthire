@@ -1,0 +1,8 @@
+# One command to build and run the pipeline:   docker compose up --build
+services:
+  pipeline:
+    build: .
+    image: nexthire-pipeline
+    env_file: .env            # API keys are passed in at run time, never baked into the image
+    volumes:
+      - ./data:/app/data      # the database + CSVs land in YOUR data/ folder, where Power BI reads them

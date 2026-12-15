@@ -1,0 +1,47 @@
+{
+  "_how_this_works": "All cleaning decisions live here so they are easy to see, explain and change. Keywords match whole words only (so 'mis' does not match 'commission'). Rules are checked top to bottom; the first match wins.",
+
+  "city_aliases": {
+    "bengaluru": "Bangalore",
+    "bangalore urban": "Bangalore",
+    "gurugram": "Gurgaon",
+    "new delhi": "Delhi",
+    "delhi ncr": "Delhi",
+    "navi mumbai": "Mumbai",
+    "mumbai suburban": "Mumbai",
+    "greater noida": "Noida",
+    "gautam buddha nagar": "Noida",
+    "madras": "Chennai",
+    "bombay": "Mumbai",
+    "calcutta": "Kolkata",
+    "secunderabad": "Hyderabad"
+  },
+
+  "role_rules": [
+    {"family": "Business Analyst",  "keywords": ["business analyst", "business analysis", "functional analyst"]},
+    {"family": "Product Analyst",   "keywords": ["product analyst", "product analytics"]},
+    {"family": "Financial Analyst", "keywords": ["financial analyst", "finance analyst", "fp&a"]},
+    {"family": "Data Analyst",      "keywords": ["data analyst", "data analytics", "analytics analyst"]},
+    {"family": "Reporting / MIS Analyst", "keywords": ["mis", "reporting analyst", "bi analyst", "business intelligence"]}
+  ],
+  "role_default": "Other Analyst",
+
+  "seniority_rules": [
+    {"level": "Intern",       "keywords": ["intern", "internship", "trainee"]},
+    {"level": "Lead / Manager", "keywords": ["lead", "manager", "head", "principal", "director"]},
+    {"level": "Senior",       "keywords": ["senior", "sr"]},
+    {"level": "Junior",       "keywords": ["junior", "jr", "associate", "entry level", "fresher", "graduate"]}
+  ],
+  "seniority_default": "Not specified",
+
+  "work_mode_rules": [
+    {"mode": "Remote", "keywords": ["remote", "work from home", "wfh"]},
+    {"mode": "Hybrid", "keywords": ["hybrid"]}
+  ],
+  "work_mode_default": "Not stated",
+
+  "salary_bounds_inr_per_year": {
+    "min": 100000,
+    "max": 10000000
+  }
+}
