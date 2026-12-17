@@ -2,9 +2,9 @@
 
 > **Business question:** *Which skills, cities and companies are driving analyst hiring in India, and what do they pay?*
 
-An end-to-end analytics project. Live job postings come in from the **Adzuna Jobs API**. A tested **Python ETL pipeline** (packaged with **Docker**) cleans them and loads them into a **SQLite star schema**. **SQL** answers the business questions and a **Power BI** dashboard presents the results. **GitHub Actions** runs the tests on every push.
+An end-to-end analytics project. Live job postings come in from the **Adzuna Jobs API**. A tested **Python ETL pipeline** (packaged with **Docker**) cleans them and loads them into a **SQLite star schema**. **SQL** answers the business questions, and the results are exported for a **Power BI** dashboard (in progress). **GitHub Actions** runs the tests on every push.
 
-![CI](https://github.com/YOUR_USERNAME/job-market-intelligence/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mahajannishant60-png/nexthire/actions/workflows/ci.yml/badge.svg)
 
 ---
 
@@ -28,7 +28,7 @@ An end-to-end analytics project. Live job postings come in from the **Adzuna Job
  [3] LOAD     src/load.py ──► data/warehouse.db  (SQLite star schema, upsert = no duplicates)
        │
        ▼
- [4] EXPORT   data/powerbi/*.csv ──► Power BI dashboard (4 pages)
+ [4] EXPORT   data/powerbi/*.csv ──► Power BI dashboard (in progress)
 
  Docker runs steps 1-4 · Pytest checks them · GitHub Actions runs the tests and builds the image on every push
 ```
@@ -55,7 +55,7 @@ An end-to-end analytics project. Live job postings come in from the **Adzuna Job
 | Cleaning | pandas, regex | Industry-standard data wrangling |
 | Storage | SQLite | A one-file database with no server to install. PostgreSQL is the natural next step |
 | Analysis | SQL (CTEs, window functions, self-joins, conditional aggregation) | Most-tested analyst skill |
-| Dashboard | Power BI (star-schema model, DAX) | Most-requested BI tool in Indian analyst postings |
+| Dashboard | Power BI (star-schema model, DAX), in progress | Most-requested BI tool in Indian analyst postings |
 | Quality | pytest | 15+ tests: cleaning rules, pagination, retries, no duplicate loads |
 | Packaging | Docker + docker compose | Runs the same on any machine |
 | Automation | GitHub Actions | Tests, a smoke run and a Docker build on every push |
@@ -65,7 +65,7 @@ An end-to-end analytics project. Live job postings come in from the **Adzuna Job
 ## Project structure
 
 ```
-job-market-intelligence/
+nexthire/
 ├── config/
 │   ├── search_config.json    # which roles to search, pages, pause between calls
 │   ├── cleaning_rules.json   # city aliases, role/seniority/work-mode rules, salary bounds
@@ -82,7 +82,7 @@ job-market-intelligence/
 │   └── analysis/01-08_*.sql  # 8 business questions
 ├── tests/                    # pytest + made-up sample API response
 ├── docs/                     # Power BI guide, project charter, findings memo
-├── powerbi/                  # put NextHire.pbix + screenshots here
+├── powerbi/                  # Power BI report + screenshots (in progress)
 ├── Dockerfile, docker-compose.yml, .dockerignore
 └── .github/workflows/ci.yml
 ```
@@ -93,7 +93,8 @@ job-market-intelligence/
 
 **1. One-time setup**
 ```powershell
-cd C:\Projects\job-market-intelligence
+git clone https://github.com/mahajannishant60-png/nexthire.git
+cd nexthire
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements-dev.txt
@@ -138,7 +139,7 @@ Run the pipeline every few days to build up history. Postings are upserted, so r
 
 ## Key findings
 
-> Fill this in from your own data after running the pipeline. See `docs/findings_memo.md`.
+In progress. The pipeline and SQL analysis are complete; findings will be added after several collection runs, so trends are based on enough data. See `docs/findings_memo.md`.
 
 ---
 
@@ -156,3 +157,7 @@ Run the pipeline every few days to build up history. Postings are upserted, so r
 - Scheduled daily runs (GitHub Actions cron or Windows Task Scheduler)
 - LLM-based skill extraction compared against the regex baseline
 - Publish to Power BI Service with scheduled refresh
+
+## License
+
+MIT License. See [LICENSE](LICENSE).

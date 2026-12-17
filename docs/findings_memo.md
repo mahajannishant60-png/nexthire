@@ -1,20 +1,13 @@
-# Findings memo (template)
+# Findings memo
 
-> Fill this in with **your own numbers** after running the pipeline (`python -m src.run_analysis`) and building the dashboard. Don't publish made-up figures.
+**Status:** in progress. The pipeline and SQL analysis are complete. Findings will be added here after several collection runs, so that trends are based on enough data.
 
-**Data:** N postings from the Adzuna Jobs API, collected between DATE and DATE, across 5 analyst search terms. Salary figures are based on M postings that advertised a salary.
-
-## Top findings
-1. **Most-demanded skill:** ___ appears in __% of postings, followed by ___ (__%) and ___ (__%).  *(Q1)*
-2. **Roles differ:** Data Analyst postings lean on ___, while Business Analyst postings emphasise ___.  *(Q2)*
-3. **Pay:** postings asking for ___ advertise __% more than those that don't (n = __).  *(Q3)*
-4. **Where:** ___ has the most postings; ___ has the highest share of remote/hybrid roles (__%).  *(Q4)*
-5. **Transparency:** only __% of postings disclose a salary.  *(Q8)*
-
-## Recommendations
-- **For a fresher:** learn ___ first, then ___. They appear together in __ postings. *(Q7)*
-- **For a training institute:** ___
-- **For recruiters:** ___
+## What this memo will report
+1. The most-demanded skills and their share of postings *(Q1)*
+2. How skill needs differ between Data Analyst and Business Analyst roles *(Q2)*
+3. Skills linked to higher advertised salaries *(Q3)*
+4. Cities with the most postings, and with the most remote or hybrid roles *(Q4)*
+5. How many postings disclose a salary *(Q8)*
 
 ## Caveats
-One data source, truncated descriptions (skill counts are a lower bound), rule-based classification, and __ pipeline runs so far.
+One data source, truncated job descriptions (so skill counts are a lower bound), and rule-based classification of roles and skills.

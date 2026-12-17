@@ -1,2 +1,2 @@
-Save your Power BI file here as `NextHire.pbix`, and page screenshots in `screenshots/`.
-Build steps are in `../docs/powerbi_guide.md`.
+Power BI dashboard for NextHire (in progress). The report file (`NextHire.pbix`) and page screenshots will be added here.
+The model and build steps are documented in `../docs/powerbi_guide.md`.
